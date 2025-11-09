@@ -1,0 +1,129 @@
+@media (max-width:1270px) {
+    .container {
+        margin: 0 auto;
+        /* max-width: 984px; */
+        padding:  40px 20px;
+    }
+
+    .hero {
+        padding: 0;
+    }
+    .td_FioCell {
+        max-width: 220px;
+        padding-right: 10px;
+    }
+    th {
+        padding-right: 10px;
+    }
+}
+
+@media (max-width:1024px) {
+
+    .td_IdCell, .head_id {
+     padding-right: 18px;   
+    }
+
+    .td_FioCell {
+        padding-right: 33px;
+        white-space: wrap;
+    }
+
+  
+    .head_createdAt,
+    .head_changedAt {
+        max-width: 92px;
+    }
+
+    .td_Date{
+        padding-right: 29px;
+    }
+
+    .td_Contacts {
+        padding-right: 40px;
+    }
+
+    .td_Buttons {
+        width: fit-content;
+        white-space: wrap;
+    }
+    #but_change {
+        margin-bottom: 5px;
+    }
+
+}
+
+@media (max-width:768px) {
+
+    .header-input {
+        max-width: 580px;
+        min-width: 450px
+    }
+
+
+    th {
+        font-size: 12px;
+    }
+    td {
+            padding: 10px 0;
+        }
+
+    .head_createdAt,
+    .head_changedAt {
+        max-width: 82px;
+    }
+
+    .td_Date {
+        white-space: wrap; 
+        padding-right: 26px;
+        max-width: 92px;
+    }
+
+    .td_Time {
+        padding: 0;
+       
+    }
+
+    .td_Contacts {
+        padding-right: 20px;
+        max-width: 129px;
+    }
+
+    .td_Buttons {
+        max-width: 105px;
+    }
+
+}
+
+
+@media (max-width:640px) {
+    .container {
+        padding: 30px 10px;
+        padding-bottom: 172px;
+    }
+
+    .header-input {
+        display: none;
+    }
+    .header {
+        padding: 8px 0;
+    }
+    .header svg {
+        margin: 0 auto;
+        width: 24px;
+        height: 24px;
+    }
+
+    .main-title {
+        font-size: 18px;
+        margin-bottom: 20px;
+    } 
+
+    .scroll-table-body {
+        overflow-x: auto;
+    }
+
+
+    td {
+        font-size: 12px;
+    }
+}
